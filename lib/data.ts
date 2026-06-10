@@ -4,3 +4,4 @@ export const starterMessage = {
   role: 'assistant',
   content: "Hi! I'm MedExplain. I can help you understand your discharge papers. Upload or describe your paperwork, or ask me anything about your medications, follow-up care, or instructions."
 };
+// hmm
